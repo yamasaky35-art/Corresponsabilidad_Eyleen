@@ -1,0 +1,267 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovedaSoft</title>
+
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- PANEL IZQUIERDO -->
+    <aside class="sidebar">
+
+        <div class="logo-box">
+
+            <img src="{% static 'img/sena.png' %}" class="logo" alt="Logo SENA">
+
+            <h2>NOVEDASOFT</h2>
+
+        </div>
+
+        <div class="perfil">
+
+            <h3>¡{{ user.username|title }}!</h3>
+
+            <span>Administrador</span>
+
+            <div class="online">
+
+                <i class="fa-solid fa-circle"></i>
+
+                En línea
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <nav>
+
+            <a href="#" class="activo">
+                <i class="fa-solid fa-house"></i>
+                Inicio
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-building"></i>
+                Centros
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-desktop"></i>
+                Ambientes
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-boxes-stacked"></i>
+                Inventario
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-file-circle-exclamation"></i>
+                Novedades
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-chart-column"></i>
+                Reportes
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-users"></i>
+                Usuarios
+            </a>
+
+        </nav>
+
+        <a href="{% url 'logout' %}" class="salir">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Cerrar Sesión</span>
+
+        </a>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="contenido">
+
+        <!-- HEADER -->
+        <header class="top">
+
+            <div class="bienvenida">
+
+                <h1>¡Bienvenido, {{ user.username|title }}!</h1>
+
+                <p>Sistema de Gestión de Novedades e Inventario</p>
+
+            </div>
+
+            <div class="perfil-top">
+
+                <i class="fa-regular fa-bell"></i>
+
+            </div>
+
+        </header>
+
+        <!-- BANNER -->
+        <section class="banner">
+
+            <div class="imagen-banner">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+            </div>
+
+            <div class="texto-banner">
+
+                <h2>Panel Principal</h2>
+
+                <p>
+                    Administra centros, ambientes, inventario,
+                    novedades y reportes desde un solo lugar.
+                </p>
+
+            </div>
+
+            <button class="btn-banner">
+
+                Ver Reportes
+
+            </button>
+
+        </section>
+
+        <!-- TARJETAS -->
+        <section class="cards">
+
+            <!-- Tus tarjetas aquí (igual que las tienes) -->
+
+        </section>
+
+<section class="cards">
+
+    <div class="card">
+
+        <div class="icono verde">
+            <i class="fa-solid fa-building"></i>
+        </div>
+
+        <h3>Centros</h3>
+
+        <p>Administrar centros de formación.</p>
+
+        <span>12 Centros registrados</span>
+
+    </div>
+
+    <div class="card">
+
+        <div class="icono azul">
+            <i class="fa-solid fa-desktop"></i>
+        </div>
+
+        <h3>Ambientes</h3>
+
+        <p>Consultar ambientes registrados.</p>
+
+        <span>48 Ambientes</span>
+
+    </div>
+
+    <div class="card">
+
+        <div class="icono naranja">
+            <i class="fa-solid fa-file-circle-exclamation"></i>
+        </div>
+
+        <h3>Novedades</h3>
+
+        <p>Registrar novedades.</p>
+
+        <span>6 Pendientes</span>
+
+    </div>
+
+    <div class="card">
+
+        <div class="icono morado">
+            <i class="fa-solid fa-chart-column"></i>
+        </div>
+
+        <h3>Reportes</h3>
+
+        <p>Generar informes del sistema.</p>
+
+        <span>8 Reportes</span>
+
+    </div>
+
+</section>
+
+<section class="tabla">
+
+    <div class="titulo-tabla">
+
+        <h2>Últimas novedades</h2>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Fecha</th>
+                <th>Ambiente</th>
+                <th>Estado</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>27/06/2026</td>
+                <td>Ambiente 201</td>
+                <td>Pendiente</td>
+
+            </tr>
+
+            <tr>
+
+                <td>27/06/2026</td>
+                <td>Ambiente 105</td>
+                <td>Pendiente</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+    </main>
+
+</body>
+
+</html>

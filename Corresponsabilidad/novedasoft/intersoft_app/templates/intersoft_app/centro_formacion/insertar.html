@@ -1,0 +1,35 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insertar centro</title>
+</head>
+<body>
+    {% if messages %}
+        {% for mensaje in messages %}
+            <p>{{ mensaje }}</p>
+        {% endfor %}
+    {% endif %}
+    <h3>Insertar un centro</h3>
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for="">NIT:</label>
+        <input type="text" name="txt_nit" nit="">
+        <label for="">REGIONAL:</label>
+        <input type="text" name="txt_reginoal" nit="">
+         <label for="">NOMBRE DE CENTRO:</label>
+        <input type="text" name="txt_nombre_centro" id="">
+         <label for="">CORREO ELECTRONICO:</label>
+        <input type="text" name="txt_correo_electronico" id="">
+         <label for="">TELEFONO:</label>
+        <input type="text" name="txt_telefono" id="">
+        <label for="">Centro disponible?</label>
+            <select name="txt_disponible" id="">
+                <option value="Si">Si</option>
+                <option value="No">No</option>
+            </select>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
